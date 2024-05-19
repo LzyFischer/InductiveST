@@ -2,7 +2,7 @@ for model_name in STGCN
 do
     for dataset_name in PEMS03
     do
-        for train_node_ratio in 0.5 0.75
+        for train_node_ratio in 0.75
         do
             for seed in 7 8
             do
